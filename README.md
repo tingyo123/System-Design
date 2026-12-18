@@ -2,7 +2,7 @@
 
 整理自 Bilibili 合集〈System Design in a Hurry〉（https://www.bilibili.com/video/BV1C6kRzQEdq/），共 40 集（Hello Interview）。每集一頁 HTML，繁體中文、保留重要英文術語；影片的說法與筆記作者的補充、更正，在頁面上用不同顏色的框分開標示。
 
-**線上閱讀**：https://tingyo123.github.io/system-design/
+**線上閱讀**：https://tingyo123.github.io/System-Design/
 
 ## 這個 repo 怎麼運作
 
