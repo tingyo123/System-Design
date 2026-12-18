@@ -1,0 +1,41 @@
+ep	title	seconds
+01	系统设计面试网络基础	4082
+02	系统设计面试中的API设计	1720
+03	CAP定理在系统设计面试中的应用	836
+04	一致性哈希简易讲解	434
+05	系统设计面试中的数据库索引 - B树、地理空间、倒排	856
+06	设计Bitly	3570
+07	设计Dropbox或Google Drive	3488
+08	设计Ticketmaster	3519
+09	设计FB新闻推送	1572
+10	设计Tinder	4402
+11	设计LeetCode（在线评测系统）	3814
+12	设计WhatsApp	3492
+13	设计实时评论	3375
+14	设计Facebook帖子搜索	4107
+15	设计YouTube前K视频	2919
+16	设计Uber	3785
+17	设计YouTube	2559
+18	设计网络爬虫	3904
+19	设计广告点击聚合器	3742
+20	Redis 深度解析	1860
+21	Elasticsearch深度解析	2643
+22	Kafka深度解析	2611
+23	系统设计面试中的API网关	385
+24	DynamoDB深度解析	1385
+25	面试中的大数据数据结构 - 布隆过滤器、计数	1551
+26	邻近搜索与地理空间索引详解	1027
+27	(Premium) 设计Yelp	3556
+28	(Premium) 设计像eBay的在线拍卖平台	2933
+29	(Premium) 设计价格追踪服务	3749
+30	(Premium) 设计Instagram	3911
+31	(Premium) 设计任务调度器	3933
+32	(Premium) 设计支付系统	3840
+33	(Premium) 设计Google文档	3712
+34	(Premium) 设计ChatGPT	2921
+35	(Premium) 扩展写入	1196
+36	(Premium) 处理争用	1819
+37	(Premium) 多步骤流程	1172
+38	(Premium) 指标监控	4236
+39	实时更新	2394
+40	扩展读取	1898
